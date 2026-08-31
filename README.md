@@ -76,12 +76,12 @@ Power BI Desktop is **Windows-only**. If you're on Mac/Linux or just want a quic
 ## Screenshots
 
 ### Overview
-The market benchmark dashboard analyzing 115 candidates across 10 companies, with 509 unique skills identified.
+The market benchmark dashboard analyzing 115 candidate profiles from the Kaggle resume dataset, with 509 unique skills identified in the market.
 
 ![Market Benchmark - Overview](overview.jpg)
 
 ### Jobs vs. My Skills
-Direct comparison of job requirements vs. your skill profile, showing 50% match rate across analyzed positions.
+Direct comparison of real job requirements (from 10 analyzed companies) vs. my skill profile, showing 50% match rate across identified positions.
 
 ![Job Openings vs. My Skills Analysis](jobs_x_me.jpg)
 
