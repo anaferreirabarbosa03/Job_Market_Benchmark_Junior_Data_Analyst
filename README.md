@@ -77,6 +77,31 @@ Power BI Desktop is **Windows-only**. If you're on Mac/Linux or just want a quic
 
 ## Screenshots
 
+### Overview
+The market benchmark dashboard analyzing 115 candidates across 10 companies, with 509 unique skills identified.
+
+![Market Benchmark - Overview](overview.jpg)
+
+### Jobs vs. My Skills
+Direct comparison of job requirements vs. your skill profile, showing 50% match rate across analyzed positions.
+
+![Job Openings vs. My Skills Analysis](jobs_x_me.jpg)
+
+### Distribution
+Scatter plot positioning candidates by technical skills mastered and education level to identify market positioning.
+
+![Distribution of Candidates by Skills and Education](distribution.jpg)
+
+### Competencies
+Side-by-side comparison of market competency distribution vs. personal profile across skill categories.
+
+![Distribution of Competencies - Market vs. Profile](competencies.jpg)
+
+### Help & Guidelines
+Dashboard documentation, navigation guide, data sources, and business definitions.
+
+![Help and Guidelines](help_and_guidelines.jpg)
+
 
 ## Author
 
