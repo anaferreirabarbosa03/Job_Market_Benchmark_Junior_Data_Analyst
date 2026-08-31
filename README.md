@@ -73,9 +73,32 @@ Power BI Desktop is **Windows-only**. If you're on Mac/Linux or just want a quic
 4. All data is already embedded in the file — no external connection or refresh is needed to browse the report
 5. Use the page tabs at the bottom to navigate between **Help & Guidelines → Overview → Distribution → Competencies → My skills x Jobs**
 
-> 💡 **No Windows machine?** The easiest fix is to publish this report to the **Power BI Service** (Power BI Desktop → *Publish*) and drop the shareable link at the top of this README — anyone can then view it from a browser, no install required. I'd recommend doing this before sharing the repo with recruiters.
-
 ## Screenshots
+
+### Overview
+The market benchmark dashboard analyzing 115 candidate profiles from the Kaggle resume dataset, with 509 unique skills identified in the market.
+
+![Market Benchmark - Overview](overview.jpg)
+
+### Jobs vs. My Skills
+Direct comparison of real job requirements (from 10 analyzed companies) vs. my skill profile, showing 50% match rate across identified positions.
+
+![Job Openings vs. My Skills Analysis](jobs_x_me.jpg)
+
+### Distribution
+Scatter plot positioning candidates by technical skills mastered and education level to identify market positioning.
+
+![Distribution of Candidates by Skills and Education](distribution.jpg)
+
+### Competencies
+Side-by-side comparison of market competency distribution vs. personal profile across skill categories.
+
+![Distribution of Competencies - Market vs. Profile](competencies.jpg)
+
+### Help & Guidelines
+Dashboard documentation, navigation guide, data sources, and business definitions.
+
+![Help and Guidelines](help_and_guidelines.jpg)
 
 
 ## Author
